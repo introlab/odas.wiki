@@ -7,3 +7,12 @@ ODAS stands for Open embeddeD Audition System. This is a library dedicated to pe
 The first step consists to install prerequisites and compile ODAS from code.
 Go to the installation [page](installation) to get the installation procedure.
 
+### Configuration
+
+### Running
+
+Once the configuration file (let's call it myConfigFile.cfg) is ready, you can launch ODAS as follows:
+
+'''
+./odascore -c myConfigFile.cfg
+'''
