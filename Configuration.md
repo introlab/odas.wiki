@@ -2,6 +2,8 @@
 
 This module defines the format and interface that will provide the RAW data from the microphones.
 
+#### Sample rate
+
 ```
 raw: 
 {
