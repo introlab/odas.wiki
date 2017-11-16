@@ -11,7 +11,7 @@ Go to the installation [page](installation) to get the installation procedure.
 
 ### Running
 
-Once the configuration file (let's call it myConfigFile.cfg) is ready, you can launch ODAS as follows:
+Once the configuration file (let's call it ``myConfigFile.cfg``) is ready, you can launch ODAS as follows:
 
 ```
 ./odascore -c myConfigFile.cfg
