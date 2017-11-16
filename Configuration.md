@@ -7,7 +7,7 @@
 This module defines the format and interface that will provide the RAW data from the microphones. Here are the elements to define:
 
 | Parameter  | Type | Description                                                |
-|:-----------|------|:-----------------------------------------------------------|
+|:-----------|:-----|:-----------------------------------------------------------|
 | fS         | uint | Sample rate in samples/sec                                 |
 | hopSize    | uint | Number of samples acquired on each channel at each frame   |
 | nBits      | uint | Number of bits per sample (must be either 8, 16, 24 or 32) |
