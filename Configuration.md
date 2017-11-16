@@ -2,8 +2,10 @@
 
 This module defines the format and interface that will provide the RAW data from the microphones. Here are the elements to define:
 
-| Parameter  | Format | Description |
-|------------|--------|-------------|
+| Parameter  | Format           | Description |
+|------------|------------------|-------------|
+| fS         | unsigned integer |             |
+| hopSize    | unsigned integer |             |
 
 #### Sample rate
 
