@@ -6,12 +6,12 @@
 
 This module defines the format and interface that will provide the RAW data from the microphones. Here are the elements to define:
 
-| Parameter  | Format           | Description                                                | User tuned |
-|------------|------------------|------------------------------------------------------------|------------|
-| fS         | unsigned integer | Sample rate in samples/sec                                 | Yes        |
-| hopSize    | unsigned integer | Number of samples acquired on each channel at each frame   | Yes        |
-| nBits      | unsigned integer | Number of bits per sample (must be either 8, 16, 24 or 32) | Yes        |
-| nChannels  | unsigned integer | Number of audio channels                                   | Yes        |
+| Parameter  | Type | Description                                                | User tuned |
+|------------|------|------------------------------------------------------------|------------|
+| fS         | uint | Sample rate in samples/sec                                 | Yes        |
+| hopSize    | uint | Number of samples acquired on each channel at each frame   | Yes        |
+| nBits      | uint | Number of bits per sample (must be either 8, 16, 24 or 32) | Yes        |
+| nChannels  | uint | Number of audio channels                                   | Yes        |
 
 Here is an example with a sample rate of 44100 samples/sec, a hop size of 512 samples, 16 bits signed samples and 8 channels:
 
