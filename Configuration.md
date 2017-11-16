@@ -33,9 +33,25 @@ raw:
 ```
 
 ### Mapping
+
 ### General
+
 ### Stationnary Noise Estimation
+
+This module stands for the stationnary noise estimation by Minima Control Recursive Averaging (MCRA):
+
+| Parameter  | Type  | Description                                                |
+|:-----------|:------|:-----------------------------------------------------------|
+| b          | uint  | _You should leave this parameter at 3_                     |
+| alphaS     | float | _You should leave this parameter at 0.1_                   |
+| L          | uint  | _You should leave this parameter at 150_                   |
+| delta      | float | _You should leave this parameter at 3.0_                   |
+| alphaD     | float | _You should leave this parameter at 0.1_                   |
+
 ### Sound Source Localization
+
 ### Sound Source Tracking
+
 ### Sound Source Separation
+
 ### Sound Source Classification
