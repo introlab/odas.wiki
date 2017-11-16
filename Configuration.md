@@ -5,7 +5,7 @@ This module defines the format and interface that will provide the RAW data from
 |------------|------------------|-------------|
 | fS         | unsigned integer |             |
 | hopSize    | unsigned integer |             |
-|------------|------------------|-------------|
+
 
 #### Sample rate
 
