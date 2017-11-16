@@ -5,11 +5,11 @@ ODAS stands for Open embeddeD Audition System. This is a library dedicated to pe
 ### Installation
 
 The first step consists to install prerequisites and compile ODAS from code.
-Go to the installation [page](installation) to get the installation procedure.
+Go to the [installation page](installation) to get the installation procedure.
 
 ### Configuration
 
-Each microphone array has a different geometry, and this needs to be configured. Moreover, additional parameters need to be specified to ensure the system will process the signals from a microphone array properly. See the configuration page for details about what to put in your configuration file.
+Each microphone array has a different geometry, and this needs to be configured. Moreover, additional parameters need to be specified to ensure the system will process the signals from a microphone array properly. See the [configuration page](configuration) for details about what to put in your configuration file.
 
 ### Running
 
