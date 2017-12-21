@@ -62,7 +62,7 @@ This module defines some general parameters that are used by most modules. Here 
 | mics.[_m_].mu.[0]     | float | Position in x of microphone _m_                            |
 | mics.[_m_].mu.[1]     | float | Position in y of microphone _m_                            |
 | mics.[_m_].mu.[2]     | float | Position in z of microphone _m_                            |
-| mics.[_m_].sigma2.[0] | float | Position in x of microphone _m_                            |
+| mics.[_m_].sigma2.[0] | float | Variance in xx ($\sigma$) of microphone _m_                |
 
 ### Stationnary Noise Estimation
 
