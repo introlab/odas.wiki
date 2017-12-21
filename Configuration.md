@@ -269,6 +269,8 @@ This module stands for the stationnary noise estimation by Minima Control Recurs
 | delta      | float | _You should leave this parameter at 3.0_                   |
 | alphaD     | float | _You should leave this parameter at 0.1_                   |
 
+Here is an example of what the Stationnary noise estimation module should look like in configuration:
+
 ```
 # Stationnary noise estimation
 
