@@ -27,8 +27,6 @@ This module defines the format and interface that will provide the RAW data from
 | nBits      | uint | Number of bits per sample (must be either 8, 16, 24 or 32) |
 | nChannels  | uint | Number of audio channels                                   |
 
-##### Example
-
 Here is an example with a sample rate of 44100 samples/sec, a hop size of 512 samples, 16 bits signed samples and 8 channels:
 
 ```
@@ -85,8 +83,6 @@ This module defines some general parameters that are used by most modules. Here 
 | spatialfilter.angle.[1]     | float | Minimum angle at which gain is 0 for space search          |
 | nThetas                     | uint  | _You should leave this parameter at 181_                   |
 | gainMin                     | float | _You should leave this parameter at 0.25_                  |
-
-##### Example
 
 Here is an example with a 16-microphone array with a cubic shape. Microphone directivity is used as the array is closed, and the microphone variance is diagonal and non-zero for axes that span the surface plane for each microphone:
 
@@ -272,8 +268,6 @@ This module stands for the stationnary noise estimation by Minima Control Recurs
 | L          | uint  | _You should leave this parameter at 150_                   |
 | delta      | float | _You should leave this parameter at 3.0_                   |
 | alphaD     | float | _You should leave this parameter at 0.1_                   |
-
-##### Example
 
 ```
 # Stationnary noise estimation
