@@ -55,6 +55,16 @@ This allows you to ignore some microphones if the RAW signal provides channels y
 |:----------------------------|:------|:-----------------------------------------------------------|
 | map                         | uint  | List of the channels used, with index starting at 1        |
 
+Here is an example where the RAW signals contain 8 channels, and you wish to use only channels 1,2,5,6 and 7.
+Once mapping is done, these channels are now referred to as microphones 1, 2, 3, 4 and 5.
+
+```
+mapping:
+{
+    map: (1,2,5,6,7);
+}
+```
+
 #### General
 
 This module defines some general parameters that are used by most modules. Here are the elements to define:
