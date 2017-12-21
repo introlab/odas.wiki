@@ -1,8 +1,8 @@
 Table of content:
 
-* Interfaces
-* Parameters
-* * [Raw](#raw)
+Interfaces
+Parameters
+* [Raw](#raw)
 
 ## Interfaces
 
