@@ -50,6 +50,17 @@ raw:
 
 ### General
 
+This module defines some general parameters that are used by most modules. Here are the elements to define:
+
+| Parameter         | Type  | Description                                                |
+|:------------------|:------|:-----------------------------------------------------------|
+| epsilon           | float | _You should leave this parameter at 1E-20_                 |
+| size.hopSize      | uint  | _You should leave this parameter at 128_                   |
+| size.frameSize    | uint  | _You should leave this parameter at 256_                   |
+| samplerate.mu     | uint  | _You should leave this parameter at 16000_                 |
+| samplerate.sigma2 | float | _You should leave this parameter at 0.01_                  |
+| mics.[_m_].mu     | float | Position in x,y,z of microphone _m_                        |
+
 ### Stationnary Noise Estimation
 
 This module stands for the stationnary noise estimation by Minima Control Recursive Averaging (MCRA):
