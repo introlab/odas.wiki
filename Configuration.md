@@ -388,6 +388,98 @@ Sound source tracking can be performed with particle filters or Kalman filters. 
 | Pfalse              | float  | _You should leave this parameter at 0.1_                    |
 | Pnew                | float  | _You should leave this parameter at 0.1_                    |
 | Ptrack              | float  | _You should leave this parameter at 0.8_                    |
+| theta_new           | float  | _You should leave this parameter at 0.9_                    |
+| N_prob              | uint   | _You should leave this parameter at 5_                      |
+| theta_prob          | float  | _You should leave this parameter at 0.8_                    |
+| N_inactive.[0]      | uint   | _You should leave this parameter at 150_                    |
+| N_inactive.[1]      | uint   | _You should leave this parameter at 200_                    |
+| N_inactive.[2]      | uint   | _You should leave this parameter at 250_                    |
+| N_inactive.[3]      | uint   | _You should leave this parameter at 250_                    |
+| theta_inactive      | float  | _You should leave this parameter at 0.9_                    |
+| kalman.sigmaQ       | float  | _You should leave this parameter at 0.001_                  |
+| particle.nParticles | uint   | _You should leave this parameter at 1000_                   |
+| particle.st_alpha   | float  | _You should leave this parameter at 2.0_                    |
+| particle.st_beta    | float  | _You should leave this parameter at 0.04_                   |
+| particle.st_ratio   | float  | _You should leave this parameter at 0.5_                    |
+| particle.ve_alpha   | float  | _You should leave this parameter at 0.05_                   |
+| particle.ve_beta    | float  | _You should leave this parameter at 0.2_                    |
+| particle.ve_ratio   | float  | _You should leave this parameter at 0.3_                    |
+| particle.ac_alpha   | float  | _You should leave this parameter at 0.5_                    |
+| particle.ac_beta    | float  | _You should leave this parameter at 0.2_                    |
+| particle.ac_ratio   | float  | _You should leave this parameter at 0.2_                    |
+| particle.Nmin       | float  | _You should leave this parameter at 0.7_                    |
+
+Here is an example of the Sound Source Tracking configuration. In this case, the system uses Kalman filters and returns up to four tracked sources in the terminal:
+
+```
+sst:
+{  
+
+    # Mode is either "kalman" or "particle"
+
+    mode = "kalman";
+
+    # Parameters used by both the Kalman and particle filter
+
+    active = (
+        { weight = 1.0; mu = 0.3; sigma2 = 0.0025 }
+    );
+
+    inactive = (
+        { weight = 1.0; mu = 0.15; sigma2 = 0.0025 }
+    );
+
+    sigmaR2_prob = 0.0025;
+    sigmaR2_active = 0.0225;
+    Pfalse = 0.1;
+    Pnew = 0.1;
+    Ptrack = 0.8;
+
+    theta_new = 0.9;
+    N_prob = 5;
+    theta_prob = 0.8;
+    N_inactive = ( 150, 200, 250, 250 );
+    theta_inactive = 0.9;
+
+    # Parameters used by the Kalman filter only
+
+    kalman: {
+
+        sigmaQ = 0.001;
+        
+    };
+   
+    # Parameters used by the particle filter only
+
+    particle: {
+
+        nParticles = 1000;
+        st_alpha = 2.0;
+        st_beta = 0.04;
+        st_ratio = 0.5;
+        ve_alpha = 0.05;
+        ve_beta = 0.2;
+        ve_ratio = 0.3;
+        ac_alpha = 0.5;
+        ac_beta = 0.2;
+        ac_ratio = 0.2;
+        Nmin = 0.7;
+
+    };
+
+    # Output to export tracked sources
+    tracked: {
+
+        format = "json";
+
+        interface: {
+            type = "terminal";
+        };
+
+    };
+
+};
+```
 
 [[Back to top](#table-of-content)]
 
