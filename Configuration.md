@@ -81,6 +81,8 @@ This module defines some general parameters that are used by most modules. Here 
 | spatialfilter.direction.[2] | float | Direction in z for space search                            |
 | spatialfilter.angle.[0]     | float | Maximum angle at which gain is 1 for space search          |
 | spatialfilter.angle.[1]     | float | Minimum angle at which gain is 0 for space search          |
+| nThetas                     | uint  | _You should leave this parameter at 181_                   |
+| gainMin                     | float | _You should leave this parameter at 0.25_                  |
 
 #### Example
 
