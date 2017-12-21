@@ -53,24 +53,27 @@ raw:
 This module defines some general parameters that are used by most modules. Here are the elements to define:
 
 | Parameter             | Type  | Description                                                |
-|:----------------------|:------|:-----------------------------------------------------------|
-| epsilon               | float | _You should leave this parameter at 1E-20_                 |
-| size.hopSize          | uint  | _You should leave this parameter at 128_                   |
-| size.frameSize        | uint  | _You should leave this parameter at 256_                   |
-| samplerate.mu         | uint  | _You should leave this parameter at 16000_                 |
-| samplerate.sigma2     | float | _You should leave this parameter at 0.01_                  |
-| mics.[_m_].mu.[0]     | float | Position in x of microphone _m_                            |
-| mics.[_m_].mu.[1]     | float | Position in y of microphone _m_                            |
-| mics.[_m_].mu.[2]     | float | Position in z of microphone _m_                            |
-| mics.[_m_].sigma2.[0] | float | Variance in xx of microphone _m_                           |
-| mics.[_m_].sigma2.[1] | float | Variance in xy of microphone _m_                           |
-| mics.[_m_].sigma2.[2] | float | Variance in xz of microphone _m_                           |
-| mics.[_m_].sigma2.[3] | float | Variance in yx of microphone _m_                           |
-| mics.[_m_].sigma2.[4] | float | Variance in yy of microphone _m_                           |
-| mics.[_m_].sigma2.[5] | float | Variance in yz of microphone _m_                           |
-| mics.[_m_].sigma2.[6] | float | Variance in zx of microphone _m_                           |
-| mics.[_m_].sigma2.[7] | float | Variance in zy of microphone _m_                           |
-| mics.[_m_].sigma2.[8] | float | Variance in zz of microphone _m_                           |
+|:-------------------------|:------|:-----------------------------------------------------------|
+| epsilon                  | float | _You should leave this parameter at 1E-20_                 |
+| size.hopSize             | uint  | _You should leave this parameter at 128_                   |
+| size.frameSize           | uint  | _You should leave this parameter at 256_                   |
+| samplerate.mu            | uint  | _You should leave this parameter at 16000_                 |
+| samplerate.sigma2        | float | _You should leave this parameter at 0.01_                  |
+| mics.[_m_].mu.[0]        | float | Position mean in x of microphone _m_                       |
+| mics.[_m_].mu.[1]        | float | Position mean in y of microphone _m_                       |
+| mics.[_m_].mu.[2]        | float | Position mean in z of microphone _m_                       |
+| mics.[_m_].sigma2.[0]    | float | Position variance in xx of microphone _m_                  |
+| mics.[_m_].sigma2.[1]    | float | Position variance in xy of microphone _m_                  |
+| mics.[_m_].sigma2.[2]    | float | Position variance in xz of microphone _m_                  |
+| mics.[_m_].sigma2.[3]    | float | Position variance in yx of microphone _m_                  |
+| mics.[_m_].sigma2.[4]    | float | Position variance in yy of microphone _m_                  |
+| mics.[_m_].sigma2.[5]    | float | Position variance in yz of microphone _m_                  |
+| mics.[_m_].sigma2.[6]    | float | Position variance in zx of microphone _m_                  |
+| mics.[_m_].sigma2.[7]    | float | Position variance in zy of microphone _m_                  |
+| mics.[_m_].sigma2.[8]    | float | Position variance in zz of microphone _m_                  |
+| mics.[_m_].direction.[0] | float | Direction in x of microphone _m_                           |
+| mics.[_m_].direction.[1] | float | Direction in y of microphone _m_                           |
+| mics.[_m_].direction.[2] | float | Direction in z of microphone _m_                           |
 
 ### Stationnary Noise Estimation
 
