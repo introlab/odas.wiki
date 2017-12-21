@@ -288,6 +288,40 @@ sne:
 
 #### Sound Source Localization
 
+```
+# Sound Source Localization
+
+ssl:
+{
+
+    nPots = 4;
+    nMatches = 10;
+    probMin = 0.3;
+    nRefinedLevels = 1;
+    interpRate = 1;
+
+    # Number of scans: level is the resolution of the sphere
+    # and delta is the size of the maximum sliding window
+    # (delta = -1 means the size is automatically computed)
+    scans = (
+        { level = 2; delta = -1; },
+        { level = 4; delta = -1; }
+    );
+
+    # Output to export potential sources
+    potential: {
+
+        format = "json";
+
+        interface: {
+            type = "terminal";
+        };
+
+    };
+
+};
+```
+
 #### Sound Source Tracking
 
 #### Sound Source Separation
