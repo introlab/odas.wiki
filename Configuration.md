@@ -10,11 +10,13 @@
   * [Sound Source Separation](#sound-source-separation)
   * [Sound Source Classification](#sound-source-classification)
 
-## Interfaces
+## Content
 
-## Parameters
+### Interfaces
 
-### Raw
+### Parameters
+
+#### Raw
 
 This module defines the format and interface that will provide the RAW data from the microphones. Here are the elements to define:
 
@@ -46,9 +48,9 @@ raw:
 };
 ```
 
-### Mapping
+#### Mapping
 
-### General
+#### General
 
 This module defines some general parameters that are used by most modules. Here are the elements to define:
 
@@ -84,7 +86,7 @@ This module defines some general parameters that are used by most modules. Here 
 | nThetas                     | uint  | _You should leave this parameter at 181_                   |
 | gainMin                     | float | _You should leave this parameter at 0.25_                  |
 
-#### Example
+##### Example
 
 Here is an example with a 16-microphone array with a cubic shape. Microphone directivity is used as the array is closed, and the microphone variance is diagonal and non-zero for axes that span the surface plane for each microphone:
 
@@ -259,7 +261,7 @@ general:
 };
 ```
 
-### Stationnary Noise Estimation
+#### Stationnary Noise Estimation
 
 This module stands for the stationnary noise estimation by Minima Control Recursive Averaging (MCRA):
 
@@ -271,7 +273,7 @@ This module stands for the stationnary noise estimation by Minima Control Recurs
 | delta      | float | _You should leave this parameter at 3.0_                   |
 | alphaD     | float | _You should leave this parameter at 0.1_                   |
 
-#### Example
+##### Example
 
 ```
 # Stationnary noise estimation
@@ -288,10 +290,10 @@ sne:
 };
 ```
 
-### Sound Source Localization
+#### Sound Source Localization
 
-### Sound Source Tracking
+#### Sound Source Tracking
 
-### Sound Source Separation
+#### Sound Source Separation
 
-### Sound Source Classification
+#### Sound Source Classification
