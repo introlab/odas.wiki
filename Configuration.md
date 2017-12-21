@@ -8,6 +8,7 @@
   * [Sound Source Localization](#sound-source-localization)
   * [Sound Source Tracking](#sound-source-tracking)
   * [Sound Source Separation](#sound-source-separation)
+  * [Sound Source Classification](#sound-source-classification)
 
 ## Interfaces
 
