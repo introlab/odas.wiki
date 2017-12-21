@@ -280,7 +280,7 @@ general:
 };
 ```
 
-[Back to top](#table-of-content)
+[[Back to top](#table-of-content)]
 
 
 #### Stationnary Noise Estimation
@@ -312,7 +312,7 @@ sne:
 };
 ```
 
-[Back to top](#table-of-content)
+[[Back to top](#table-of-content)]
 
 
 #### Sound Source Localization
@@ -365,20 +365,20 @@ ssl:
 };
 ```
 
-[Back to top](#table-of-content)
+[[Back to top](#table-of-content)]
 
 
 #### Sound Source Tracking
 
-[Back to top](#table-of-content)
+[[Back to top](#table-of-content)]
 
 
 #### Sound Source Separation
 
-[Back to top](#table-of-content)
+[[Back to top](#table-of-content)]
 
 
 #### Sound Source Classification
 
-[Back to top](#table-of-content)
+[[Back to top](#table-of-content)]
 
