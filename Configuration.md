@@ -1,6 +1,6 @@
 ## Table of content
-* Interfaces
-* Parameters
+* [Interfaces](#interfaces)
+* [Parameters](#parameters)
   * [Raw](#raw)
   * [Mapping](#mapping)
   * [General](#general)
