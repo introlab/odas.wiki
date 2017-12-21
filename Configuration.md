@@ -41,9 +41,9 @@ raw:
     interface: {
         type = "file";
         path = "mics.raw";      
-    }
+    };
 
-}
+};
 ```
 
 ### Mapping
@@ -82,6 +82,212 @@ This module defines some general parameters that are used by most modules. Here 
 | spatialfilter.angle.[0]     | float | Maximum angle at which gain is 1 for space search          |
 | spatialfilter.angle.[1]     | float | Minimum angle at which gain is 0 for space search          |
 
+#### Example
+
+Here is an example with a 16-microphone array with a cubic shape. Microphone directivity is used as the array is closed, and the microphone variance is diagonal and non-zero for axes that span the surface plane for each microphone:
+
+```
+general:
+{
+    
+    epsilon = 1E-20;
+
+    size: 
+    {
+        hopSize = 128;
+        frameSize = 256;
+    };
+    
+    samplerate:
+    {
+        mu = 16000;
+        sigma2 = 0.01;
+    };
+
+    speedofsound:
+    {
+        mu = 343.0;
+        sigma2 = 25.0;
+    };
+
+    mics = (
+        
+        # Microphone 1
+        { 
+            mu = ( +0.1250, -0.0725, +0.0725 ); 
+            sigma2 = ( 0.0, 0.0, 0.0, 0.0, +1E-6, 0.0, 0.0, 0.0, +1E-6 );
+            direction = ( +1.000, +0.000, +0.000 );
+            #angle = ( 80.0, 100.0 );
+            angle = ( 180.0, 180.0 );
+        },
+
+        # Microphone 2
+        { 
+            mu = ( +0.1250, +0.0725, +0.0725 ); 
+            sigma2 = ( 0.0, 0.0, 0.0, 0.0, +1E-6, 0.0, 0.0, 0.0, +1E-6 );
+            direction = ( +1.000, +0.000, +0.000 );
+            #angle = ( 80.0, 100.0 );
+            angle = ( 180.0, 180.0 );
+
+        },
+
+        # Microphone 3
+        { 
+            mu = ( +0.1250, -0.0725, -0.0725 ); 
+            sigma2 = ( 0.0, 0.0, 0.0, 0.0, +1E-6, 0.0, 0.0, 0.0, +1E-6 );
+            direction = ( +1.000, +0.000, +0.000 );
+            #angle = ( 80.0, 100.0 );
+            angle = ( 180.0, 180.0 );
+
+        },
+
+        # Microphone 4
+        { 
+            mu = ( +0.1250, +0.0725, -0.0725 ); 
+            sigma2 = ( 0.0, 0.0, 0.0, 0.0, +1E-6, 0.0, 0.0, 0.0, +1E-6 );
+            direction = ( +1.000, +0.000, +0.000 );
+            #angle = ( 80.0, 100.0 );
+            angle = ( 180.0, 180.0 );
+
+        },
+
+        # Microphone 5
+        { 
+            mu = ( +0.0725, +0.1250, +0.0725 ); 
+            sigma2 = ( +1E-6, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, +1E-6 );
+            direction = ( +0.000, +1.000, +0.000 );
+            #angle = ( 80.0, 100.0 );
+            angle = ( 180.0, 180.0 );
+
+        },
+
+        # Microphone 6
+        { 
+            mu = ( -0.0725, +0.1250, +0.0725 ); 
+            sigma2 = ( +1E-6, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, +1E-6 );
+            direction = ( +0.000, +1.000, +0.000 );
+            #angle = ( 80.0, 100.0 );
+            angle = ( 180.0, 180.0 );
+
+        },
+
+        # Microphone 7
+        { 
+            mu = ( +0.0725, +0.1250, -0.0725 ); 
+            sigma2 = ( +1E-6, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, +1E-6 );
+            direction = ( +0.000, +1.000, +0.000 );
+            #angle = ( 80.0, 100.0 );
+            angle = ( 180.0, 180.0 );
+
+        },
+
+        # Microphone 8
+        { 
+            mu = ( -0.0725, +0.1250, -0.0725 ); 
+            sigma2 = ( +1E-6, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, +1E-6 );
+            direction = ( +0.000, +1.000, +0.000 );
+            #angle = ( 80.0, 100.0 );
+            angle = ( 180.0, 180.0 );
+
+        },
+
+        # Microphone 9
+        { 
+            mu = ( -0.1250, +0.0725, +0.0725 ); 
+            sigma2 = ( 0.0, 0.0, 0.0, 0.0, +1E-6, 0.0, 0.0, 0.0, +1E-6 );
+            direction = ( -1.000, +0.000, +0.000 );
+            #angle = ( 80.0, 100.0 );
+            angle = ( 180.0, 180.0 );
+
+        },
+
+        # Microphone 10
+        { 
+            mu = ( -0.1250, -0.0725, +0.0725 ); 
+            sigma2 = ( 0.0, 0.0, 0.0, 0.0, +1E-6, 0.0, 0.0, 0.0, +1E-6 );
+            direction = ( -1.000, +0.000, +0.000 );
+            #angle = ( 80.0, 100.0 );
+            angle = ( 180.0, 180.0 );
+
+        },
+
+        # Microphone 11
+        { 
+            mu = ( -0.1250, +0.0725, -0.0725 ); 
+            sigma2 = ( 0.0, 0.0, 0.0, 0.0, +1E-6, 0.0, 0.0, 0.0, +1E-6 );
+            direction = ( -1.000, +0.000, +0.000 );
+            #angle = ( 80.0, 100.0 );
+            angle = ( 180.0, 180.0 );
+
+        },        
+
+        # Microphone 12
+        { 
+            mu = ( -0.1250, -0.0725, -0.0725 ); 
+            sigma2 = ( 0.0, 0.0, 0.0, 0.0, +1E-6, 0.0, 0.0, 0.0, +1E-6 );
+            direction = ( -1.000, +0.000, +0.000 );
+            #angle = ( 80.0, 100.0 );
+            angle = ( 180.0, 180.0 );
+
+        },         
+
+        # Microphone 13
+        { 
+            mu = ( -0.0725, -0.1250, +0.0725 ); 
+            sigma2 = ( +1E-6, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, +1E-6 );
+            direction = ( +0.000, -1.000, +0.000 );
+            #angle = ( 80.0, 100.0 );
+            angle = ( 180.0, 180.0 );
+
+        },  
+
+        # Microphone 14
+        { 
+            mu = ( +0.0725, -0.1250, +0.0725 ); 
+            sigma2 = ( +1E-6, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, +1E-6 );
+            direction = ( +0.000, -1.000, +0.000 );
+            #angle = ( 80.0, 100.0 );
+            angle = ( 180.0, 180.0 );
+
+        },       
+
+        # Microphone 15
+        { 
+            mu = ( -0.0725, -0.1250, -0.0725 ); 
+            sigma2 = ( +1E-6, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, +1E-6 );
+            direction = ( +0.000, -1.000, +0.000 );
+            #angle = ( 80.0, 100.0 );
+            angle = ( 180.0, 180.0 );
+
+        },  
+
+        # Microphone 16
+        { 
+            mu = ( +0.0725, -0.1250, -0.0725 ); 
+            sigma2 = ( +1E-6, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, +1E-6 );
+            direction = ( +0.000, -1.000, +0.000 );
+            #angle = ( 80.0, 100.0 );
+            angle = ( 180.0, 180.0 );
+
+        }  
+        
+    );
+
+    # Spatial filter to include only a range of direction if required
+    # (may be useful to remove false detections from the floor)
+    spatialfilter: {
+
+        direction = ( +0.000, +0.000, +1.000 );
+        angle = (80.0, 90.0);
+
+    };    
+
+    nThetas = 181;
+    gainMin = 0.25;
+
+};
+```
+
 ### Stationnary Noise Estimation
 
 This module stands for the stationnary noise estimation by Minima Control Recursive Averaging (MCRA):
@@ -108,7 +314,7 @@ sne:
     delta = 3.0;
     alphaD = 0.1;
 
-}
+};
 ```
 
 ### Sound Source Localization
