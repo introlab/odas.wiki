@@ -48,6 +48,13 @@ raw:
 
 #### Mapping
 
+Mapping provides a way to select the microphones which are to be used by ODAS.
+This allows you to ignore some microphones if the RAW signal provides channels you would like to ignore.
+
+| Parameter                   | Type  | Description                                                |
+|:----------------------------|:------|:-----------------------------------------------------------|
+| map                         | uint  | List of the channels used, with index starting at 1        |
+
 #### General
 
 This module defines some general parameters that are used by most modules. Here are the elements to define:
