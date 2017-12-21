@@ -372,6 +372,23 @@ ssl:
 
 #### Sound Source Tracking
 
+Sound source tracking can be performed with particle filters or Kalman filters. Kalman filters are recommanded as they provide improved accuracy and reduce the computational load significantly.
+
+| Parameter           | Type   | Description                                                 |
+|:--------------------|:-------|:------------------------------------------------------------|
+| mode                | string | Is either "particle" or "kalman" according to method chosen |
+| active.[0].weight   | float  | _You should leave this parameter at 1.0_                    |
+| active.[0].mu       | float  | _You should leave this parameter at 0.3_                    |
+| active.[0].sigma2   | float  | _You should leave this parameter at 0.0025_                 |
+| inactive.[0].weight | float  | _You should leave this parameter at 1.0_                    |
+| inactive.[0].mu     | float  | _You should leave this parameter at 0.15_                   |
+| inactive.[0].sigma2 | float  | _You should leave this parameter at 0.0025_                 |
+| sigmaR2_prob        | float  | _You should leave this parameter at 0.0025_                 |
+| sigmaR2_active      | float  | _You should leave this parameter at 0.0225_                 |
+| Pfalse              | float  | _You should leave this parameter at 0.1_                    |
+| Pnew                | float  | _You should leave this parameter at 0.1_                    |
+| Ptrack              | float  | _You should leave this parameter at 0.8_                    |
+
 [[Back to top](#table-of-content)]
 
 
