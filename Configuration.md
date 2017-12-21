@@ -46,6 +46,8 @@ raw:
 };
 ```
 
+[Back to top](#table-of-content)
+
 #### Mapping
 
 Mapping provides a way to select the microphones which are to be used by ODAS.
