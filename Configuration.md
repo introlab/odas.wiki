@@ -1,6 +1,5 @@
-Table of content:
-
-Interfaces
+**Table of content**
+* Interfaces
 * Parameters
   * [Raw](#raw)
 
