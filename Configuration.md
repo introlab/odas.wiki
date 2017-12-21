@@ -62,7 +62,7 @@ Once mapping is done, these channels are now referred to as microphones 1, 2, 3,
 mapping:
 {
     map: (1,2,5,6,7);
-}
+};
 ```
 
 #### General
