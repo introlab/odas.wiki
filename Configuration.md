@@ -5,6 +5,9 @@
   * [Mapping](#mapping)
   * [General](#general)
   * [Stationnary Noise Estimation](#stationnary-noise-estimation)
+  * [Sound Source Localization](#sound-source-localization)
+  * [Sound Source Tracking](#sound-source-tracking)
+  * [Sound Source Separation](#sound-source-separation)
 
 ## Interfaces
 
