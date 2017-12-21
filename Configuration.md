@@ -2,6 +2,9 @@
 * Interfaces
 * Parameters
   * [Raw](#raw)
+  * [Mapping](#mapping)
+  * [General](#general)
+  * [Stationnary Noise Estimation](#stationnary-noise-estimation)
 
 ## Interfaces
 
