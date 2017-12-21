@@ -331,6 +331,8 @@ This module generates sources with potential directions of arrival for sound:
 | scans.[1].level | uint  | _You should leave this parameter at 4_                     |
 | scans.[2].level | int   | _You should leave this parameter at -1_                    |
 
+Here is an example of the Sound Source Localization configuration. In this case, the potential sources are displayed in the terminal:
+
 ```
 # Sound Source Localization
 
