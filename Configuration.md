@@ -305,6 +305,20 @@ sne:
 
 #### Sound Source Localization
 
+This module generates sources with potential directions of arrival for sound:
+
+| Parameter       | Type  | Description                                                |
+|:----------------|:------|:-----------------------------------------------------------|
+| nPots           | uint  | _You should leave this parameter at 4_                     |
+| nMatches        | uint  | _You should leave this parameter at 10_                    |
+| probMin         | float | _You should leave this parameter at 0.3_                   |
+| nRefinedLevels  | uint  | _You should leave this parameter at 1_                     |
+| interpRate      | uint  | _You should leave this parameter at 1_                     |
+| scans.[0].level | uint  | _You should leave this parameter at 2_                     |
+| scans.[0].delta | int   | _You should leave this parameter at -1_                    |
+| scans.[1].level | uint  | _You should leave this parameter at 4_                     |
+| scans.[2].level | int   | _You should leave this parameter at -1_                    |
+
 ```
 # Sound Source Localization
 
