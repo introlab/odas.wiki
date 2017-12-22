@@ -507,14 +507,79 @@ Sound source separation allows to enhance the sound source of interest:
 | ms.winSizeGlobal            | uint   | _You should leave this parameter at 23_                    |
 | ms.winSizeFrame             | uint   | _You should leave this parameter at 256_                   |
 
-Here is an example where the RAW signals contain 8 channels, and you wish to use only channels 1,2,5,6 and 7.
-Once mapping is done, these channels are now referred to as microphones 1, 2, 3, 4 and 5.
+Here is an example where the system outputs the separated and post-filtered signas in files separated.raw and postfiltered.raw. The number of channels correspond to the maximum number of simultaneously tracked sources.
 
 ```
-mapping:
+sss:
 {
-    map: (1,2,5,6,7);
+    
+    # Mode is either "dds", "dgss" or "dmvdr"
+
+    mode_sep = "dds";
+    mode_pf = "ms";
+
+    gain_sep = 1.0;
+    gain_pf = 10.0;
+
+    dds: {
+
+    };
+
+    dgss: {
+
+        mu = 0.01;
+        lambda = 0.5;
+
+    };
+
+    dmvdr: {
+
+    };
+
+    ms: {
+
+        alphaPmin = 0.07;
+        eta = 0.5;
+        alphaZ = 0.8;        
+        thetaWin = 0.3;
+        alphaWin = 0.3;
+        maxAbsenceProb = 0.9;
+        Gmin = 0.01;
+        winSizeLocal = 3;
+        winSizeGlobal = 23;
+        winSizeFrame = 256;
+
+    };
+
+    separated: {
+
+        fS = 16000;
+        hopSize = 128;
+        nBits = 16;        
+
+        interface: {
+            type = "file";
+            path = "separated.raw";
+        };        
+
+    };
+
+    postfiltered: {
+
+        fS = 16000;
+        hopSize = 128;
+        nBits = 16;        
+        gain = 10.0;
+
+        interface: {
+            type = "file";
+            path = "postfiltered.raw";
+        };        
+
+    };
+
 };
+
 ```
 
 [[Back to top](#table-of-content)]
