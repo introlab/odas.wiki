@@ -579,13 +579,41 @@ sss:
     };
 
 };
-
 ```
 
 [[Back to top](#table-of-content)]
 
 
 #### Sound Source Classification
+
+Sound classification needs to be improved. For now just leave the following configuration:
+
+```
+classify:
+{
+    
+    frameSize = 4096;
+    winSize = 3;
+    tauMin = 88;
+    tauMax = 551;
+    deltaTauMax = 20;
+    alpha = 0.3;
+    gamma = 0.05;
+    phiMin = 0.5;
+    r0 = 0.2;    
+
+    category: {
+
+        format = "undefined";
+
+        interface: {
+            type = "blackhole";
+        }
+
+    }
+
+};
+```
 
 [[Back to top](#table-of-content)]
 
