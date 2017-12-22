@@ -486,6 +486,37 @@ sst:
 
 #### Sound Source Separation
 
+Sound source separation allows to enhance the sound source of interest:
+
+| Parameter                   | Type   | Description                                                |
+|:----------------------------|:-------|:-----------------------------------------------------------|
+| mode_sep                    | string | _You should leave this parameter at "dds"_                 |
+| mode_pf                     | string | _You should leave this parameter at "ms"_                  |
+| gain_sep                    | float  | Gain to change the volume of the separated stream          |
+| gain_pf                     | float  | Gain to change the volume of the post-filtered stream      |
+| dgss.mu                     | float  | _You should leave this parameter at 0.01_                  |
+| dgss.lambda                 | float  | _You should leave this parameter at 0.5_                   |
+| ms.alphaPmin                | float  | _You should leave this parameter at 0.07_                  |
+| ms.eta                      | float  | _You should leave this parameter at 0.5_                   |
+| ms.alphaZ                   | float  | _You should leave this parameter at 0.8_                   |
+| ms.thetaWin                 | float  | _You should leave this parameter at 0.3_                   |
+| ms.alphaWin                 | float  | _You should leave this parameter at 0.3_                   |
+| ms.maxAbsenceProb           | float  | _You should leave this parameter at 0.9_                   |
+| ms.Gmin                     | float  | _You should leave this parameter at 0.01_                  |
+| ms.winSizeLocal             | uint   | _You should leave this parameter at 3_                     |
+| ms.winSizeGlobal            | uint   | _You should leave this parameter at 23_                    |
+| ms.winSizeFrame             | uint   | _You should leave this parameter at 256_                   |
+
+Here is an example where the RAW signals contain 8 channels, and you wish to use only channels 1,2,5,6 and 7.
+Once mapping is done, these channels are now referred to as microphones 1, 2, 3, 4 and 5.
+
+```
+mapping:
+{
+    map: (1,2,5,6,7);
+};
+```
+
 [[Back to top](#table-of-content)]
 
 
