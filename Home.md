@@ -2,7 +2,7 @@ ODAS stands for Open embeddeD Audition System. This is a library dedicated to pe
 
 ## Demonstration
 
-[Video here](https://youtu.be/n7y2rLAnd5I)
+[![ODAS Demonstration](https://img.youtube.com/vi/n7y2rLAnd5I/0.jpg)](https://youtu.be/n7y2rLAnd5I)
 
 ## Getting started
 
