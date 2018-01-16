@@ -492,7 +492,7 @@ Sound source separation allows to enhance the sound source of interest:
 | Parameter                   | Type   | Description                                                |
 |:----------------------------|:-------|:-----------------------------------------------------------|
 | mode_sep                    | string | _You should leave this parameter at "dds"_                 |
-| mode_pf                     | string | _You should leave this parameter at "ms"_                  |
+| mode_pf                     | string | _You should leave this parameter at "ss"_                  |
 | gain_sep                    | float  | Gain to change the volume of the separated stream          |
 | gain_pf                     | float  | Gain to change the volume of the post-filtered stream      |
 | dgss.mu                     | float  | _You should leave this parameter at 0.01_                  |
@@ -507,6 +507,9 @@ Sound source separation allows to enhance the sound source of interest:
 | ms.winSizeLocal             | uint   | _You should leave this parameter at 3_                     |
 | ms.winSizeGlobal            | uint   | _You should leave this parameter at 23_                    |
 | ms.winSizeFrame             | uint   | _You should leave this parameter at 256_                   |
+| ss.Gmin                     | float  | _You should leave this parameter at 0.01_                  |
+| ss.Gmid                     | float  | _You should leave this parameter at 0.9_                   |
+| ss.Gslope                   | float  | _You should leave this parameter at 10.0_                  |
 
 Here is an example where the system outputs the separated and post-filtered signas in files separated.raw and postfiltered.raw. The number of channels correspond to the maximum number of simultaneously tracked sources.
 
@@ -514,10 +517,11 @@ Here is an example where the system outputs the separated and post-filtered sign
 sss:
 {
     
-    # Mode is either "dds", "dgss" or "dmvdr"
+    # Separation mode is either "dds" or "dgss"
+    # Post-filtering mode is either "ms" or "ss"
 
     mode_sep = "dds";
-    mode_pf = "ms";
+    mode_pf = "ss";
 
     gain_sep = 1.0;
     gain_pf = 10.0;
