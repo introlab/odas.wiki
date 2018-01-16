@@ -559,7 +559,7 @@ sss:
     ss: {
 
         Gmin = 0.01;
-        Gmid = 0.5;
+        Gmid = 0.9;
         Gslope = 10.0;
 
     }
