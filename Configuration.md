@@ -1,4 +1,4 @@
-ODAS ![Analytics](https://ga-beacon.appspot.com/UA-27707792-4/github-configuration?pixel) 
+![Analytics](https://ga-beacon.appspot.com/UA-27707792-4/github-configuration?pixel) 
 ## Table of content
 * [Interfaces](#interfaces)
 * [Parameters](#parameters)
