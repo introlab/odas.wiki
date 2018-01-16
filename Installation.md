@@ -1,3 +1,4 @@
+![Analytics](https://ga-beacon.appspot.com/UA-27707792-4/github-installation?pixel) 
 ## Prerequisites
 
 You will need CMake, GCC and the following external libraries:
