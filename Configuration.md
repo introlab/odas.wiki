@@ -552,6 +552,14 @@ sss:
 
     };
 
+    ss: {
+
+        Gmin = 0.01;
+        Gmid = 0.5;
+        Gslope = 10.0;
+
+    }
+
     separated: {
 
         fS = 16000;
