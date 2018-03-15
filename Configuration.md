@@ -378,6 +378,7 @@ Sound source tracking can be performed with particle filters or Kalman filters. 
 | Parameter           | Type   | Description                                                 |
 |:--------------------|:-------|:------------------------------------------------------------|
 | mode                | string | Is either "particle" or "kalman" according to method chosen |
+| add                 | string | _You should leave this parameter at "dynamic"_              |
 | active.[0].weight   | float  | _You should leave this parameter at 1.0_                    |
 | active.[0].mu       | float  | _You should leave this parameter at 0.3_                    |
 | active.[0].sigma2   | float  | _You should leave this parameter at 0.0025_                 |
@@ -386,6 +387,7 @@ Sound source tracking can be performed with particle filters or Kalman filters. 
 | inactive.[0].sigma2 | float  | _You should leave this parameter at 0.0025_                 |
 | sigmaR2_prob        | float  | _You should leave this parameter at 0.0025_                 |
 | sigmaR2_active      | float  | _You should leave this parameter at 0.0225_                 |
+| sigmaR2_target      | float  | _You should leave this parameter at 0.0025_                 |
 | Pfalse              | float  | _You should leave this parameter at 0.1_                    |
 | Pnew                | float  | _You should leave this parameter at 0.1_                    |
 | Ptrack              | float  | _You should leave this parameter at 0.8_                    |
@@ -420,6 +422,10 @@ sst:
 
     mode = "kalman";
 
+    # Add is either "static" or "dynamic"
+
+    add = "dynamic";
+
     # Parameters used by both the Kalman and particle filter
 
     active = (
@@ -432,6 +438,7 @@ sst:
 
     sigmaR2_prob = 0.0025;
     sigmaR2_active = 0.0225;
+    sigmaR2_target = 0.0025;
     Pfalse = 0.1;
     Pnew = 0.1;
     Ptrack = 0.8;
@@ -467,6 +474,8 @@ sst:
         Nmin = 0.7;
 
     };
+
+    target: ();
 
     # Output to export tracked sources
     tracked: {
