@@ -12,12 +12,12 @@ The shape of your array will influence the space in which ODAS can perform sound
 
 When the microphone array spans a line, the direction of arrival of the sound source can only be estimated on an arc from 0 to 180 degrees:
 
-![Line span](https://raw.githubusercontent.com/introlab/odas/master/images/tutorial/scan_array_line.svg)
+![Line span](https://raw.githubusercontent.com/introlab/odas/master/images/tutorial/scan_array_line.png)
 
 #### Spanning a plane
 
 When the microphone array spans a plane, the direction of arrival of the sound source can only be estimated on a half sphere:
 
-![Plane span](https://raw.githubusercontent.com/introlab/odas/master/images/tutorial/scan_array_plane.svg)
+![Plane span](https://raw.githubusercontent.com/introlab/odas/master/images/tutorial/scan_array_plane.png)
 
 #### Spanning all 3d space
