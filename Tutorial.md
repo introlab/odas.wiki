@@ -21,3 +21,7 @@ When the microphone array spans a plane, the direction of arrival of the sound s
 ![Plane span](https://raw.githubusercontent.com/introlab/odas/master/images/tutorial/scan_array_plane.png)
 
 #### Spanning all 3d space
+
+When the microphone array spans the 3d space, the direction of arrival of the sound source can be estimated on the full sphere:
+
+![Plane span](https://raw.githubusercontent.com/introlab/odas/master/images/tutorial/scan_array_space.png)
