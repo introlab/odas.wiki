@@ -1,5 +1,4 @@
 ![Analytics](https://ga-beacon.appspot.com/UA-27707792-4/github-tutorial?pixel) 
-
 ## Choosing a microphone array
 
 One of the pros of ODAS is that it can work with microphone arrays of various geometries and sizes.
