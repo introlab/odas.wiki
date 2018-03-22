@@ -8,10 +8,12 @@ The geometry of the microphone array must be provided to the library via the con
 Generally speaking, there are three types of arrays: arrays that span a line, a plane, and the 3d space.
 The shape of your array will influence the space in which ODAS can perform sound source localization and tracking.
 
-### Spanning a line
+#### Spanning a line
+
+When the microphone array spans a line, the direction of arrival of the sound source can only be estimated on an arc from 0 to 180 degrees:
 
 ![Line span](https://raw.githubusercontent.com/introlab/odas/master/images/tutorial/scan_array_line.png)
 
-### Spanning a plane
+#### Spanning a plane
 
-### Spanning all 3d space
+#### Spanning all 3d space
