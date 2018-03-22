@@ -25,17 +25,18 @@ sudo apt-get install libasound2-dev
 Clone the project:
 
 ```
-git clone https://github.com/introlab/odas.git --branch=dev
+git clone https://github.com/introlab/odas.git
 ```
 
 Create a folder to build the project:
 
 ```
+cd odas
 mkdir build
 cd build
 ```
 
-Run CMake:
+Run CMake (in the build directory) :
 
 ```
 cmake ../
