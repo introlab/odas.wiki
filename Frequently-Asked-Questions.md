@@ -1,4 +1,4 @@
-ODAS ![Analytics](https://ga-beacon.appspot.com/UA-27707792-4/github-faq?pixel) 
+![Analytics](https://ga-beacon.appspot.com/UA-27707792-4/github-faq?pixel) 
 ### Estimating the distance between a source and the microphone array
 
 **Question**
