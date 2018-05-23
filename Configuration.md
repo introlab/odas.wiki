@@ -76,37 +76,37 @@ mapping:
 
 This module defines some general parameters that are used by most modules. Here are the elements to define:
 
-| Parameter                   | Type  | Description                                                |
-|:----------------------------|:------|:-----------------------------------------------------------|
-| epsilon                     | float | _You should leave this parameter at 1E-20_                 |
-| size.hopSize                | uint  | _You should leave this parameter at 128_                   |
-| size.frameSize              | uint  | _You should leave this parameter at 256_                   |
-| samplerate.mu               | uint  | _You should leave this parameter at 16000_                 |
-| samplerate.sigma2           | float | _You should leave this parameter at 0.01_                  |
-| mics.[_m_].mu.[0]           | float | Position mean in x of microphone _m_                       |
-| mics.[_m_].mu.[1]           | float | Position mean in y of microphone _m_                       |
-| mics.[_m_].mu.[2]           | float | Position mean in z of microphone _m_                       |
-| mics.[_m_].sigma2.[0]       | float | Position variance in xx of microphone _m_                  |
-| mics.[_m_].sigma2.[1]       | float | Position variance in xy of microphone _m_                  |
-| mics.[_m_].sigma2.[2]       | float | Position variance in xz of microphone _m_                  |
-| mics.[_m_].sigma2.[3]       | float | Position variance in yx of microphone _m_                  |
-| mics.[_m_].sigma2.[4]       | float | Position variance in yy of microphone _m_                  |
-| mics.[_m_].sigma2.[5]       | float | Position variance in yz of microphone _m_                  |
-| mics.[_m_].sigma2.[6]       | float | Position variance in zx of microphone _m_                  |
-| mics.[_m_].sigma2.[7]       | float | Position variance in zy of microphone _m_                  |
-| mics.[_m_].sigma2.[8]       | float | Position variance in zz of microphone _m_                  |
-| mics.[_m_].direction.[0]    | float | Direction in x of microphone _m_                           |
-| mics.[_m_].direction.[1]    | float | Direction in y of microphone _m_                           |
-| mics.[_m_].direction.[2]    | float | Direction in z of microphone _m_                           |
-| mics.[_m_].angle.[0]        | float | Maximum angle at which gain is 1 for microphone _m_        |
-| mics.[_m_].angle.[1]        | float | Minimum angle at which gain is 0 for microphone _m_        |
-| spatialfilter.direction.[0] | float | Direction in x for space search                            |
-| spatialfilter.direction.[1] | float | Direction in y for space search                            |
-| spatialfilter.direction.[2] | float | Direction in z for space search                            |
-| spatialfilter.angle.[0]     | float | Maximum angle at which gain is 1 for space search          |
-| spatialfilter.angle.[1]     | float | Minimum angle at which gain is 0 for space search          |
-| nThetas                     | uint  | _You should leave this parameter at 181_                   |
-| gainMin                     | float | _You should leave this parameter at 0.25_                  |
+| Parameter                        | Type  | Description                                                     |
+|:---------------------------------|:------|:----------------------------------------------------------------|
+| epsilon                          | float | _You should leave this parameter at 1E-20_                      |
+| size.hopSize                     | uint  | _You should leave this parameter at 128_                        |
+| size.frameSize                   | uint  | _You should leave this parameter at 256_                        |
+| samplerate.mu                    | uint  | _You should leave this parameter at 16000_                      |
+| samplerate.sigma2                | float | _You should leave this parameter at 0.01_                       |
+| mics.[_m_].mu.[0]                | float | Position mean in x of microphone _m_                            |
+| mics.[_m_].mu.[1]                | float | Position mean in y of microphone _m_                            |
+| mics.[_m_].mu.[2]                | float | Position mean in z of microphone _m_                            |
+| mics.[_m_].sigma2.[0]            | float | Position variance in xx of microphone _m_                       |
+| mics.[_m_].sigma2.[1]            | float | Position variance in xy of microphone _m_                       |
+| mics.[_m_].sigma2.[2]            | float | Position variance in xz of microphone _m_                       |
+| mics.[_m_].sigma2.[3]            | float | Position variance in yx of microphone _m_                       |
+| mics.[_m_].sigma2.[4]            | float | Position variance in yy of microphone _m_                       |
+| mics.[_m_].sigma2.[5]            | float | Position variance in yz of microphone _m_                       |
+| mics.[_m_].sigma2.[6]            | float | Position variance in zx of microphone _m_                       |
+| mics.[_m_].sigma2.[7]            | float | Position variance in zy of microphone _m_                       |
+| mics.[_m_].sigma2.[8]            | float | Position variance in zz of microphone _m_                       |
+| mics.[_m_].direction.[0]         | float | Direction in x of microphone _m_                                |
+| mics.[_m_].direction.[1]         | float | Direction in y of microphone _m_                                |
+| mics.[_m_].direction.[2]         | float | Direction in z of microphone _m_                                |
+| mics.[_m_].angle.[0]             | float | Maximum angle at which gain is 1 for microphone _m_             |
+| mics.[_m_].angle.[1]             | float | Minimum angle at which gain is 0 for microphone _m_             |
+| spatialfilter[_s_].direction.[0] | float | Direction in x for space search filter _s_                      |
+| spatialfilter[_s_].direction.[1] | float | Direction in y for space search filter _s_                      |
+| spatialfilter[_s_].direction.[2] | float | Direction in z for space search filter _s_                      |
+| spatialfilter[_s_].angle.[0]     | float | Maximum angle at which gain is 1 for space search filter _s_    |
+| spatialfilter[_s_].angle.[1]     | float | Minimum angle at which gain is 0 for space search filter _s_    |
+| nThetas                          | uint  | _You should leave this parameter at 181_                        |
+| gainMin                          | float | _You should leave this parameter at 0.25_                       |
 
 Here is an example with a 16-microphone array with a cubic shape. Microphone directivity is used as the array is closed, and the microphone variance is diagonal and non-zero for axes that span the surface plane for each microphone:
 
