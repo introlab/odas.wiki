@@ -22,5 +22,5 @@ Each microphone array has a different geometry, and this needs to be configured.
 Once the configuration file (let's call it ``myConfigFile.cfg``) is ready, you can launch ODAS as follows:
 
 ```
-./odascore -c myConfigFile.cfg
+./odaslive -c myConfigFile.cfg
 ```
