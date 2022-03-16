@@ -20,6 +20,13 @@ ALSA:
 ```
 sudo apt-get install libasound2-dev
 ```
+
+PulseAudio:
+
+```
+sudo apt-get install libpulse-dev
+```
+
 ## Installing
 
 Clone the project:
